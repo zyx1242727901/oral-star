@@ -1,0 +1,5 @@
+export { default as ChildSwitcher } from './ChildSwitcher.vue'
+export { default as ChildCard } from './ChildCard.vue'
+export { default as StarPlanet } from './StarPlanet.vue'
+export { default as TodayTask } from './TodayTask.vue'
+export { default as StatsCard } from './StatsCard.vue'

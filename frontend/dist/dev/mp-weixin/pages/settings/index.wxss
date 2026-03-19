@@ -1,0 +1,149 @@
+/**
+ * 全局样式变量
+ * 定义主题色、字体大小、间距等
+ */
+/* ==================== 颜色变量 ==================== */
+/* 主色调 */
+/* 辅助色 */
+/* 成功色 */
+/* 警告色 */
+/* 错误色 */
+/* 信息色 */
+/* 中性色 */
+/* 边框色 */
+/* 背景色 */
+/* ==================== 字体变量 ==================== */
+/* 字体大小 */
+/* 字体粗细 */
+/* 行高 */
+/* ==================== 间距变量 ==================== */
+/* ==================== 边框变量 ==================== */
+/* 边框宽度 */
+/* ==================== 阴影变量 ==================== */
+/* ==================== 动画变量 ==================== */
+/* ==================== 屏幕变量 ==================== */
+/* ==================== z-index 层级 ==================== */
+/* ==================== 其他变量 ==================== */
+/* 透明度 */
+/* 过渡 */
+/* 断点 */
+.settings-page.data-v-b4180827 {
+  min-height: 100vh;
+  background: #f5f6fa;
+}
+
+/* 导航栏 */
+.nav-bar.data-v-b4180827 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 88rpx;
+  padding: 0 24rpx;
+  padding-top: var(--status-bar-height, 44px);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+.nav-back.data-v-b4180827,
+.nav-right.data-v-b4180827 {
+  width: 120rpx;
+  height: 80rpx;
+  display: flex;
+  align-items: center;
+}
+.nav-right.data-v-b4180827 {
+  justify-content: flex-end;
+}
+.back-icon.data-v-b4180827 {
+  font-size: 40rpx;
+  color: #fff;
+}
+.nav-title.data-v-b4180827 {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #fff;
+}
+.saving-text.data-v-b4180827 {
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* 页面内容 */
+.page-content.data-v-b4180827 {
+  height: calc(100vh - 88rpx - var(--status-bar-height, 44px));
+  padding: 24rpx;
+}
+.section.data-v-b4180827 {
+  margin-bottom: 24rpx;
+}
+
+/* 其他设置 */
+.other-settings.data-v-b4180827 {
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 24rpx;
+}
+.section-header.data-v-b4180827 {
+  margin-bottom: 20rpx;
+}
+.section-title.data-v-b4180827 {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333;
+}
+.setting-item.data-v-b4180827 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+.setting-item.data-v-b4180827:last-child {
+  border-bottom: none;
+}
+.setting-info.data-v-b4180827 {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+.setting-icon.data-v-b4180827 {
+  font-size: 36rpx;
+  margin-right: 20rpx;
+}
+.setting-text.data-v-b4180827 {
+  display: flex;
+  flex-direction: column;
+}
+.setting-label.data-v-b4180827 {
+  font-size: 28rpx;
+  color: #333;
+  margin-bottom: 4rpx;
+}
+.setting-desc.data-v-b4180827 {
+  font-size: 24rpx;
+  color: #999;
+}
+.setting-arrow.data-v-b4180827 {
+  display: flex;
+  align-items: center;
+}
+.vip-badge.data-v-b4180827 {
+  font-size: 20rpx;
+  color: #f5a623;
+  background: linear-gradient(135deg, #fff9e6 0%, #fff3cc 100%);
+  padding: 4rpx 12rpx;
+  border-radius: 8rpx;
+  margin-right: 12rpx;
+}
+.arrow-icon.data-v-b4180827 {
+  font-size: 32rpx;
+  color: #ccc;
+}
+
+/* 底部提示 */
+.footer-tips.data-v-b4180827 {
+  text-align: center;
+  padding: 40rpx 0;
+}
+.tips-text.data-v-b4180827 {
+  font-size: 24rpx;
+  color: #999;
+}

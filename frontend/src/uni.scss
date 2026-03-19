@@ -1,0 +1,156 @@
+/**
+ * 全局样式变量
+ * 定义主题色、字体大小、间距等
+ */
+
+/* ==================== 颜色变量 ==================== */
+
+/* 主色调 */
+$primary-color: #4A90E2;
+$primary-light: #6BA3E8;
+$primary-dark: #357ABD;
+
+/* 辅助色 */
+$secondary-color: #FF6B6B;
+$secondary-light: #FF8585;
+$secondary-dark: #E55555;
+
+/* 成功色 */
+$success-color: #52C41A;
+$success-light: #73D13D;
+$success-dark: #389E0D;
+
+/* 警告色 */
+$warning-color: #FAAD14;
+$warning-light: #FFC53D;
+$warning-dark: #D48806;
+
+/* 错误色 */
+$error-color: #F5222D;
+$error-light: #FF4D4F;
+$error-dark: #CF1322;
+
+/* 信息色 */
+$info-color: #1890FF;
+$info-light: #40A9FF;
+$info-dark: #096DD9;
+
+/* 中性色 */
+$text-color-primary: #303133;
+$text-color-regular: #606266;
+$text-color-secondary: #909399;
+$text-color-placeholder: #C0C4CC;
+
+/* 边框色 */
+$border-color-base: #DCDFE6;
+$border-color-light: #E4E7ED;
+$border-color-lighter: #EBEEF5;
+$border-color-extra-light: #F2F6FC;
+
+/* 背景色 */
+$bg-color: #F5F5F5;
+$bg-color-page: #FFFFFF;
+$bg-color-overlay: rgba(0, 0, 0, 0.5);
+
+/* ==================== 字体变量 ==================== */
+
+/* 字体大小 */
+$font-size-xs: 20rpx;
+$font-size-sm: 24rpx;
+$font-size-base: 28rpx;
+$font-size-md: 32rpx;
+$font-size-lg: 36rpx;
+$font-size-xl: 40rpx;
+$font-size-xxl: 48rpx;
+
+/* 字体粗细 */
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-bold: 700;
+
+/* 行高 */
+$line-height-base: 1.5;
+$line-height-lg: 1.8;
+$line-height-sm: 1.2;
+
+/* ==================== 间距变量 ==================== */
+
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-base: 24rpx;
+$spacing-md: 32rpx;
+$spacing-lg: 40rpx;
+$spacing-xl: 48rpx;
+$spacing-xxl: 64rpx;
+
+/* ==================== 边框变量 ==================== */
+
+$border-radius-none: 0;
+$border-radius-sm: 4rpx;
+$border-radius-base: 8rpx;
+$border-radius-md: 12rpx;
+$border-radius-lg: 16rpx;
+$border-radius-xl: 24rpx;
+$border-radius-circle: 50%;
+
+/* 边框宽度 */
+$border-width-base: 2rpx;
+$border-width-thin: 1rpx;
+$border-width-thick: 4rpx;
+
+/* ==================== 阴影变量 ==================== */
+
+$shadow-xs: 0 2rpx 4rpx rgba(0, 0, 0, 0.05);
+$shadow-sm: 0 4rpx 8rpx rgba(0, 0, 0, 0.08);
+$shadow-base: 0 8rpx 16rpx rgba(0, 0, 0, 0.12);
+$shadow-lg: 0 16rpx 32rpx rgba(0, 0, 0, 0.16);
+$shadow-xl: 0 24rpx 48rpx rgba(0, 0, 0, 0.2);
+
+/* ==================== 动画变量 ==================== */
+
+$animation-duration-fast: 200ms;
+$animation-duration-base: 300ms;
+$animation-duration-slow: 500ms;
+
+$animation-timing-function-base: cubic-bezier(0.4, 0, 0.2, 1);
+$animation-timing-function-ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+$animation-timing-function-ease-in: cubic-bezier(0.42, 0, 1, 1);
+$animation-timing-function-ease-out: cubic-bezier(0, 0, 0.58, 1);
+$animation-timing-function-ease-in-out: cubic-bezier(0.42, 0, 0.58, 1);
+
+/* ==================== 屏幕变量 ==================== */
+
+$screen-xs: 480rpx;
+$screen-sm: 768rpx;
+$screen-md: 992rpx;
+$screen-lg: 1200rpx;
+$screen-xl: 1600rpx;
+
+/* ==================== z-index 层级 ==================== */
+
+$z-index-dropdown: 1000;
+$z-index-sticky: 1020;
+$z-index-fixed: 1030;
+$z-index-modal-backdrop: 1040;
+$z-index-modal: 1050;
+$z-index-popover: 1060;
+$z-index-tooltip: 1070;
+
+/* ==================== 其他变量 ==================== */
+
+/* 透明度 */
+$opacity-disabled: 0.6;
+$opacity-loading: 0.7;
+
+/* 过渡 */
+$transition-base: all $animation-duration-base $animation-timing-function-base;
+$transition-fade: opacity $animation-duration-base linear;
+$transition-slide: transform $animation-duration-base $animation-timing-function-base;
+
+/* 断点 */
+$breakpoint-xs: 0;
+$breakpoint-sm: 576rpx;
+$breakpoint-md: 768rpx;
+$breakpoint-lg: 992rpx;
+$breakpoint-xl: 1200rpx;
+$breakpoint-xxl: 1600rpx;

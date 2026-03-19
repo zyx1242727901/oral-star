@@ -1,0 +1,51 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: oral-star-backend
+  
+  datasource:
+    url: jdbc:mysql://localhost:3306/oral_star?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: ${DB_PASSWORD:root}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+    validate-on-migrate: true
+
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  type-aliases-package: com.oralstar.entity
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+# 微信小程序配置
+wechat:
+  mini-program:
+    app-id: ${WX_APP_ID:your_app_id}
+    app-secret: ${WX_APP_SECRET:your_app_secret}
+
+# 微信支付配置
+wx:
+  pay:
+    app-id: ${WX_PAY_APP_ID:your_app_id}
+    mch-id: ${WX_PAY_MCH_ID:your_mch_id}
+    api-key: ${WX_PAY_API_KEY:your_api_key}
+    notify-url: ${WX_PAY_NOTIFY_URL:https://your-domain.com/api/v1/payment/callback}
+
+# JWT配置
+jwt:
+  secret: ${JWT_SECRET:oral-star-jwt-secret-key-2024-very-long-and-secure}
+  expiration: 604800000  # 7天，单位毫秒
+
+logging:
+  level:
+    com.oralstar: DEBUG
+    org.springframework.web: INFO

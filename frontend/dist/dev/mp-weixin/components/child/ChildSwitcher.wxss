@@ -1,0 +1,159 @@
+/**
+ * 全局样式变量
+ * 定义主题色、字体大小、间距等
+ */
+/* ==================== 颜色变量 ==================== */
+/* 主色调 */
+/* 辅助色 */
+/* 成功色 */
+/* 警告色 */
+/* 错误色 */
+/* 信息色 */
+/* 中性色 */
+/* 边框色 */
+/* 背景色 */
+/* ==================== 字体变量 ==================== */
+/* 字体大小 */
+/* 字体粗细 */
+/* 行高 */
+/* ==================== 间距变量 ==================== */
+/* ==================== 边框变量 ==================== */
+/* 边框宽度 */
+/* ==================== 阴影变量 ==================== */
+/* ==================== 动画变量 ==================== */
+/* ==================== 屏幕变量 ==================== */
+/* ==================== z-index 层级 ==================== */
+/* ==================== 其他变量 ==================== */
+/* 透明度 */
+/* 过渡 */
+/* 断点 */
+/**
+ * 全局样式变量
+ * 定义主题色、字体大小、间距等
+ */
+/* ==================== 颜色变量 ==================== */
+/* 主色调 */
+/* 辅助色 */
+/* 成功色 */
+/* 警告色 */
+/* 错误色 */
+/* 信息色 */
+/* 中性色 */
+/* 边框色 */
+/* 背景色 */
+/* ==================== 字体变量 ==================== */
+/* 字体大小 */
+/* 字体粗细 */
+/* 行高 */
+/* ==================== 间距变量 ==================== */
+/* ==================== 边框变量 ==================== */
+/* 边框宽度 */
+/* ==================== 阴影变量 ==================== */
+/* ==================== 动画变量 ==================== */
+/* ==================== 屏幕变量 ==================== */
+/* ==================== z-index 层级 ==================== */
+/* ==================== 其他变量 ==================== */
+/* 透明度 */
+/* 过渡 */
+/* 断点 */
+.child-switcher.data-v-0a2abef7 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32rpx 40rpx;
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  box-shadow: 0 4rpx 8rpx rgba(0, 0, 0, 0.08);
+}
+.child-info.data-v-0a2abef7 {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+.avatar-wrapper.data-v-0a2abef7 {
+  position: relative;
+  width: 100rpx;
+  height: 100rpx;
+  background: linear-gradient(135deg, #E8F4FD, #D4E8F9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 32rpx;
+}
+.avatar-wrapper .avatar.data-v-0a2abef7 {
+  font-size: 56rpx;
+}
+.avatar-wrapper .switch-indicator.data-v-0a2abef7 {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 32rpx;
+  height: 32rpx;
+  background: #4A90E2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.avatar-wrapper .switch-indicator .switch-icon.data-v-0a2abef7 {
+  font-size: 16rpx;
+  color: #FFFFFF;
+}
+.info-content.data-v-0a2abef7 {
+  flex: 1;
+}
+.name-row.data-v-0a2abef7 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8rpx;
+}
+.name-row .child-name.data-v-0a2abef7 {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #303133;
+  margin-right: 16rpx;
+}
+.name-row .grade-tag.data-v-0a2abef7 {
+  padding: 4rpx 12rpx;
+  background: rgba(74, 144, 226, 0.1);
+  border-radius: 4rpx;
+}
+.name-row .grade-tag .grade-text.data-v-0a2abef7 {
+  font-size: 20rpx;
+  color: #4A90E2;
+}
+.level-row.data-v-0a2abef7 {
+  display: flex;
+  align-items: center;
+}
+.level-row .level-text.data-v-0a2abef7 {
+  font-size: 24rpx;
+  color: #FAAD14;
+  font-weight: 500;
+  margin-right: 16rpx;
+}
+.level-row .exp-bar.data-v-0a2abef7 {
+  flex: 1;
+  max-width: 200rpx;
+  height: 8rpx;
+  background: #EBEEF5;
+  border-radius: 4rpx;
+  overflow: hidden;
+}
+.level-row .exp-bar .exp-fill.data-v-0a2abef7 {
+  height: 100%;
+  background: linear-gradient(90deg, #FAAD14, #FFD700);
+  border-radius: 4rpx;
+  transition: width 300ms;
+}
+.settings-btn.data-v-0a2abef7 {
+  width: 80rpx;
+  height: 80rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.settings-btn .settings-icon.data-v-0a2abef7 {
+  font-size: 48rpx;
+}

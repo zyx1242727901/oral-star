@@ -1,0 +1,47 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: oral-star-backend-test
+  
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;MODE=MySQL
+    username: sa
+    password: 
+    driver-class-name: org.h2.Driver
+  
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+  
+  flyway:
+    enabled: false
+  
+  h2:
+    console:
+      enabled: true
+
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  type-aliases-package: com.oralstar.entity
+  configuration:
+    map-underscore-to-camel-case: true
+
+# 微信小程序配置（测试环境使用mock值）
+wechat:
+  mini-program:
+    app-id: test_app_id
+    app-secret: test_app_secret
+
+# JWT配置
+jwt:
+  secret: test-jwt-secret-key-for-unit-testing-only-32chars
+  expiration: 604800000
+
+logging:
+  level:
+    com.oralstar: DEBUG

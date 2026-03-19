@@ -1,0 +1,183 @@
+/**
+ * 全局样式变量
+ * 定义主题色、字体大小、间距等
+ */
+/* ==================== 颜色变量 ==================== */
+/* 主色调 */
+/* 辅助色 */
+/* 成功色 */
+/* 警告色 */
+/* 错误色 */
+/* 信息色 */
+/* 中性色 */
+/* 边框色 */
+/* 背景色 */
+/* ==================== 字体变量 ==================== */
+/* 字体大小 */
+/* 字体粗细 */
+/* 行高 */
+/* ==================== 间距变量 ==================== */
+/* ==================== 边框变量 ==================== */
+/* 边框宽度 */
+/* ==================== 阴影变量 ==================== */
+/* ==================== 动画变量 ==================== */
+/* ==================== 屏幕变量 ==================== */
+/* ==================== z-index 层级 ==================== */
+/* ==================== 其他变量 ==================== */
+/* 透明度 */
+/* 过渡 */
+/* 断点 */
+.answer-page.data-v-013f5599 {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+/* 导航栏 */
+.nav-bar.data-v-013f5599 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24rpx 32rpx;
+  padding-top: calc(24rpx + env(safe-area-inset-top));
+}
+.nav-back.data-v-013f5599 {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  color: #fff;
+}
+.nav-back .back-icon.data-v-013f5599 {
+  font-size: 32rpx;
+}
+.nav-back .back-text.data-v-013f5599 {
+  font-size: 28rpx;
+}
+.nav-title.data-v-013f5599 {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #fff;
+}
+.nav-right .timer.data-v-013f5599 {
+  font-size: 28rpx;
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8rpx 16rpx;
+  border-radius: 20rpx;
+}
+
+/* 进度条区域 */
+.progress-section.data-v-013f5599 {
+  padding: 0 32rpx 24rpx;
+}
+
+/* 题目区域 */
+.question-section.data-v-013f5599 {
+  flex: 1;
+  padding: 0 32rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 键盘区域 */
+.keyboard-section.data-v-013f5599 {
+  background: #fff;
+  border-radius: 32rpx 32rpx 0 0;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* 完成弹窗 */
+.complete-modal.data-v-013f5599 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.complete-overlay.data-v-013f5599 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+.complete-content.data-v-013f5599 {
+  position: relative;
+  width: 85%;
+  max-width: 600rpx;
+  background: #fff;
+  border-radius: 32rpx;
+  padding: 48rpx;
+  text-align: center;
+}
+.complete-icon.data-v-013f5599 {
+  font-size: 80rpx;
+  margin-bottom: 16rpx;
+}
+.complete-title.data-v-013f5599 {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 32rpx;
+}
+.complete-stats.data-v-013f5599 {
+  background: #f8f9fa;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 32rpx;
+}
+.stat-row.data-v-013f5599 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12rpx 0;
+}
+.stat-row.data-v-013f5599:not(:last-child) {
+  border-bottom: 1rpx solid #eee;
+}
+.stat-label.data-v-013f5599 {
+  font-size: 28rpx;
+  color: #666;
+}
+.stat-value.data-v-013f5599 {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+.stat-value.correct.data-v-013f5599 {
+  color: #4caf50;
+}
+.stat-value.wrong.data-v-013f5599 {
+  color: #f44336;
+}
+.complete-actions.data-v-013f5599 {
+  display: flex;
+  gap: 24rpx;
+}
+.btn-home.data-v-013f5599,
+.btn-result.data-v-013f5599 {
+  flex: 1;
+  height: 88rpx;
+  border: none;
+  border-radius: 44rpx;
+  font-size: 30rpx;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-home.data-v-013f5599 {
+  background: #f0f0f0;
+  color: #666;
+}
+.btn-result.data-v-013f5599 {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+}

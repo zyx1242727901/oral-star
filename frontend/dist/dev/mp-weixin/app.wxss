@@ -1,0 +1,174 @@
+/**
+ * 全局样式变量
+ * 定义主题色、字体大小、间距等
+ */
+/* ==================== 颜色变量 ==================== */
+/* 主色调 */
+/* 辅助色 */
+/* 成功色 */
+/* 警告色 */
+/* 错误色 */
+/* 信息色 */
+/* 中性色 */
+/* 边框色 */
+/* 背景色 */
+/* ==================== 字体变量 ==================== */
+/* 字体大小 */
+/* 字体粗细 */
+/* 行高 */
+/* ==================== 间距变量 ==================== */
+/* ==================== 边框变量 ==================== */
+/* 边框宽度 */
+/* ==================== 阴影变量 ==================== */
+/* ==================== 动画变量 ==================== */
+/* ==================== 屏幕变量 ==================== */
+/* ==================== z-index 层级 ==================== */
+/* ==================== 其他变量 ==================== */
+/* 透明度 */
+/* 过渡 */
+/* 断点 */
+/* 全局样式 */
+/**
+ * 全局样式变量
+ * 定义主题色、字体大小、间距等
+ */
+/* ==================== 颜色变量 ==================== */
+/* 主色调 */
+/* 辅助色 */
+/* 成功色 */
+/* 警告色 */
+/* 错误色 */
+/* 信息色 */
+/* 中性色 */
+/* 边框色 */
+/* 背景色 */
+/* ==================== 字体变量 ==================== */
+/* 字体大小 */
+/* 字体粗细 */
+/* 行高 */
+/* ==================== 间距变量 ==================== */
+/* ==================== 边框变量 ==================== */
+/* 边框宽度 */
+/* ==================== 阴影变量 ==================== */
+/* ==================== 动画变量 ==================== */
+/* ==================== 屏幕变量 ==================== */
+/* ==================== z-index 层级 ==================== */
+/* ==================== 其他变量 ==================== */
+/* 透明度 */
+/* 过渡 */
+/* 断点 */
+page {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #F5F5F5;
+  color: #303133;
+}
+/* 重置样式 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+/* 通用样式类 */
+.container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 24rpx;
+}
+.flex {
+  display: flex;
+}
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+.text-center {
+  text-align: center;
+}
+.text-left {
+  text-align: left;
+}
+.text-right {
+  text-align: right;
+}
+/* 按钮样式 */
+.btn-primary {
+  background-color: #4A90E2;
+  color: #fff;
+  border: none;
+  border-radius: 8rpx;
+  padding: 24rpx 40rpx;
+  font-size: 28rpx;
+  cursor: pointer;
+}
+.btn-primary:active {
+  opacity: 0.8;
+}
+.btn-secondary {
+  background-color: #FF6B6B;
+  color: #fff;
+  border: none;
+  border-radius: 8rpx;
+  padding: 24rpx 40rpx;
+  font-size: 28rpx;
+  cursor: pointer;
+}
+.btn-secondary:active {
+  opacity: 0.8;
+}
+/* 卡片样式 */
+.card {
+  background-color: #fff;
+  border-radius: 8rpx;
+  padding: 24rpx;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+/* 输入框样式 */
+.input {
+  border: 1px solid #DCDFE6;
+  border-radius: 8rpx;
+  padding: 24rpx;
+  font-size: 28rpx;
+  width: 100%;
+}
+/* 加载样式 */
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40rpx;
+  color: #909399;
+}
+/* 空状态样式 */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48rpx;
+  color: #909399;
+}
+.empty .empty-icon {
+  font-size: 48px;
+  margin-bottom: 24rpx;
+}
+.empty .empty-text {
+  font-size: 28rpx;
+}
+/* 分割线样式 */
+.divider {
+  height: 1px;
+  background-color: #DCDFE6;
+  margin: 24rpx 0;
+}page{--status-bar-height:25px;--top-window-height:0px;--window-top:0px;--window-bottom:0px;--window-left:0px;--window-right:0px;--window-magin:0px}[data-c-h="true"]{display: none !important;}

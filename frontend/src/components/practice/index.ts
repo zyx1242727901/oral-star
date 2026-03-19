@@ -1,0 +1,5 @@
+export { default as QuestionCard } from './QuestionCard.vue'
+export { default as AnswerInput } from './AnswerInput.vue'
+export { default as ProgressBar } from './ProgressBar.vue'
+export { default as NumberKeyboard } from './NumberKeyboard.vue'
+export { default as AnswerFeedback } from './AnswerFeedback.vue'

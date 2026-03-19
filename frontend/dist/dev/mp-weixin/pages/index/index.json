@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "口算星球",
+  "navigationStyle": "custom",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "today-card": "../../components/home/TodayCard",
+    "week-card": "../../components/home/WeekCard",
+    "child-switcher": "../../components/child/ChildSwitcher"
+  }
+}
